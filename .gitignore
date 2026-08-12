@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+temp_audio_chunk.wav
+temp_audio.mp3
+qdrant_data/
+.env
