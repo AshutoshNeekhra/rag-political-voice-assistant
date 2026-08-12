@@ -335,8 +335,7 @@ The current version successfully demonstrates the complete pipeline:
 ```
 
 ## 👨‍💻 Author
-
-**Ashutosh Neekhra**
+Ashutosh Neekhra
 B.Tech — Computer Science Engineering (AI & ML)
 Email: neekhraashutosh@gmail.com
 
